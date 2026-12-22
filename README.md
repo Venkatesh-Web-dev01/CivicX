@@ -479,7 +479,8 @@ For the mobile application, run `flutter analyze` and `flutter test` inside `mob
 ## Limitations and Future Scope
 
 - **Authorized government integrations:** connect to appropriate official grievance APIs only with verified access and authorization. The current demo does not establish a government partnership or official complaint registration.
-- **Fake-image prevention:** strengthen live-camera capture using multi-angle challenges, screen detection, duplicate checks, timestamp/location consistency and review of suspicious reports. No detector guarantees authenticity; these are proposed enhancements unless independently verified in the current build.
+- **Fake-image prevention:** strengthen live-camera capture using multi-angle challenges, screen detection, duplicate checks, timestamp/location consistency and review of suspicious reports. No detector guarantees authenticity;
+-  these are proposed enhancements unless independently verified in the current build.
 - **Duplicate reports:** improve category, location and visual-similarity matching without incorrectly merging distinct issues.
 - **Resolution evidence:** verify image upload, attachment processing and before/after display; never treat simulated photographs as genuine repair proof.
 - **Reliability:** improve Cloudinary delivery, persistent vector storage, background monitoring, error handling and memory profiling.
