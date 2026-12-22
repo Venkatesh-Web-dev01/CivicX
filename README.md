@@ -186,7 +186,6 @@ flowchart TD
 
 **Workflow stage and physical work percentage are separate.** For example, Stage 4 of 6 does not imply 66.7% physical completion. If an authority reports 60% work completed, the dashboard can display 60%. If no percentage is supplied, the agent must not fabricate one.
 
-The manual follow-up feature records a reminder when an authority has not responded. It does not automatically send repeated emails to authorities.
 
 ## Backend Optimization
 
