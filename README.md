@@ -415,7 +415,8 @@ A publicly distributed release needs proper signing, privacy disclosures and rea
 | Start command | `uvicorn app.main:app --host 0.0.0.0 --port $PORT` |
 | Health check path | `/health`, if available in the deployed version |
 
-Set backend environment variables securely on Render. The optimized build command assumes PyTorch is no longer required by production dependencies. Ensure the ChromaDB knowledge base and model files are available or rebuilt reliably after deployment; free instance storage may be ephemeral. Free hosting may sleep when inactive, interrupting background Gmail monitoring. Test peak memory during actual AI requests, not only startup.
+Set backend environment variables securely on Render. The optimized build command assumes PyTorch is no longer required by production dependencies. Ensure the ChromaDB knowledge base and model files are available or rebuilt reliably after deployment;
+free instance storage may be ephemeral. Free hosting may sleep when inactive, interrupting background Gmail monitoring. Test peak memory during actual AI requests, not only startup.
 
 ### Vercel — React frontend
 
