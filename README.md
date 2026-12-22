@@ -433,7 +433,6 @@ Set the production frontend environment variable:
 VITE_API_BASE_URL=https://civicx-backend-6i9t.onrender.com
 ```
 
-Redeploy after changing build-time frontend variables. Ensure SPA routes such as OAuth callbacks resolve correctly.
 
 ### Live backend URLs
 
